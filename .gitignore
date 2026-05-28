@@ -1,0 +1,25 @@
+# Секреты — только .env.example в репо
+.env
+.env.*
+!.env.example
+
+# Node / Vite
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Go
+*.exe
+*.test
+/vendor/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Cursor / локальное
+.cursor/
